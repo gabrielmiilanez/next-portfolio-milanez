@@ -10,7 +10,7 @@ const Footer = () => {
   return (
     <div className="w-full">
       <footer aria-label="Site Footer" className="bg-darkess">
-        <div className="relative px-4 py-16 sm:px-6 lg:px-8 lg:pt-24">
+        <div className="relative px-4 py-10 sm:px-6 lg:px-8 lg:pt-24">
           <div className="absolute top-4 right-4 sm:top-6 sm:right-6 lg:top-8 lg:right-8">
             <a
               className="inline-block rounded-full bg-principal p-2 text-black shadow transition hover:bg-secondary sm:p-3 lg:p-4 cursor-pointer"
@@ -44,18 +44,11 @@ const Footer = () => {
                   </h1>
                 </Link>
               </div>
-
-              <p className="mx-auto mt-6 max-w-md text-center leading-relaxed text-gray-500 lg:text-left">
-                {
-                  "Quanto mais avança a tecnologia, mais respeitado será o ser que"
-                }
-                {" se mantiver Humano."} -Marco Aurélio Ferreira
-              </p>
             </div>
           </div>
 
-          <p className="mt-5 text-center text-sm text-gray-500 lg:text-right">
-            Copyright &copy; Gabriel Milanez 2023. Direitos reservados.
+          <p className="text-center text-sm text-gray-500 lg:text-right">
+            Copyright &copy; Gabriel Milanez 2025. Direitos reservados.
           </p>
         </div>
       </footer>

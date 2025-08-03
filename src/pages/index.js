@@ -29,12 +29,7 @@ export default function Home() {
       <Navbar />
       <div className="mt-16 max-w-[1240px] m-auto flex flex-col items-center">
         <Hero />
-        <About />
-        <Services />
-        <Projects />
-        <Clients />
-        <CallToAction />
-        <Contact />
+        
         {/* <ContactWithForm /> */}
       </div>
       <Footer />

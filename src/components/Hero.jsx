@@ -47,7 +47,7 @@ const Hero = () => {
               <h2 className="text-xl text-principal ml-2 md:text-3xl xl:text-4xl">
                 <Typewriter
                   options={{
-                    strings: ["Desenvolvedor Front-End"],
+                    strings: ["Desenvolvedor FullStack"],
                     autoStart: true,
                     loop: true,
                     cursor: "_",
@@ -60,7 +60,7 @@ const Hero = () => {
                 <Button
                   icon={<CgFileDocument />}
                   title="Currículo"
-                  link="https://1drv.ms/f/s!AnV10JJ1-_YAivZjNM0I6Csld6U51A?e=PWJAqH"
+                  link="https://1drv.ms/f/c/41614471984440a7/EqdARJhxRGEggEFvAAAAAAABVl1MvGz750qfCH9_mVTe7g?e=fN15ze"
                 />
 
                 <Button
